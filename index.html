@@ -60,7 +60,7 @@ nav .scroll a:hover{color:var(--red)}
   <div>
     <h1>Harshita Chaudhary</h1>
     <div class="role">HR Business Partner · global, remote and multicultural workforce</div>
-    <p>HR Business Partner for a fully remote team of 40 across 11 countries, and owner of HR data for VGL Group, around 3,000 employees in 7 countries. I run HR end to end and work with leadership to bring AI into everyday HR.</p>
+    <p>HR Business Partner for a fully remote team of 40 across 11 countries, and owner of HR data for VGL Group, around 3,000 employees in 7 countries. I run HR end to end, including full-cycle recruitment, and work with leadership to bring AI into everyday HR.</p>
     <p class="where">Jaipur, India · works across UK, European and US time zones · MBA in HR and Finance</p>
     <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="https://www.linkedin.com/in/harshitachaudhary-profile">LinkedIn</a></div>
   </div>
@@ -229,7 +229,7 @@ const jobs=[
  {now:1,when:'Jun 2026 to present',t:'HR Business Partner, Mindful Souls',o:'VGL Group (Vaibhav Global Ltd)',b:[
   'Run end-to-end HR for 40 people in 11 countries: hiring, onboarding, monthly 1:1s, payroll inputs and exits.',
   'Led appraisals with market benchmarking, and wrote maternity and promotion policies.',
-  'Hired freelancers and full-time employees across Europe, the UK and India.',
+  'Ran end-to-end recruitment for freelancers and full-time employees across Europe, the UK and India.',
   'Run employee engagement, satisfaction and Great Place to Work surveys.']},
  {when:'Jul 2025 to Jun 2026',t:'HR MIS Specialist',o:'VGL Group (Vaibhav Global Ltd)',b:[
   'Owned HR data and reporting for about 3,000 employees across India, the US, the UK, Germany, Bali, Bangkok and China.',
@@ -263,14 +263,14 @@ const story=[
  ['Chapter 2','Automating the routine','Automated the overtime, attrition and new-hire feedback reports, and moved offer letters and onboarding onto AI-assisted, automated workflows.'],
  ['Chapter 3','Partnering a global remote team','Became HR Business Partner for Mindful Souls: 40 people in 11 countries, 10+ nationalities, with a seat in the weekly leadership meeting.'],
  ['Chapter 4','Building culture, policy and trust','Ran monthly 1:1 conversations with everyone in the team. Created and rolled out policies and compliance, including maternity leave and promotion policies. Led employee engagement, the Great Place to Work survey and the employee satisfaction survey.'],
- ['Chapter 5','Hiring and growing talent','Hired freelancers and full-time employees across Europe, the UK and India, meeting urgent needs through referrals, apprenticeships and skills-based assessment. Ran a career-pathing survey to map growth routes for the team.'],
+ ['Chapter 5','Hiring and growing talent','Ran end-to-end recruitment for freelancers and full-time employees across Europe, the UK and India, meeting urgent needs through referrals, apprenticeships and skills-based assessment. Ran a career-pathing survey to map growth routes for the team.'],
  ['Chapter 6 · Up next','One home for HR','Working on automating and connecting our HR platforms into one place, so data, processes and people insights live together.']
 ];
 document.getElementById('story').innerHTML=story.map(c=>`<div class="ch"><div class="k">${esc(c[0])}</div><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p></div>`).join('');
 const li=a=>a.map(x=>`<div class="item"><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join('');
 
 
-const hr=['HR business partnering','Global remote teams','Employee lifecycle','Performance management','Talent acquisition','HR policy','Employee engagement','People analytics','HR automation','AI in HR'];
+const hr=['HR business partnering','Global remote teams','Employee lifecycle','Performance management','End-to-end recruitment','Talent acquisition','HR policy','Employee engagement','People analytics','HR automation','AI in HR'];
 const tools=['Excel','greytHR','HiBob','HONO','Recruitee','SurveyMonkey','Asana','Hubstaff','Slack','Generative AI tools'];
 document.getElementById('hr').innerHTML=hr.map(x=>`<span>${esc(x)}</span>`).join('');
 document.getElementById('tools').innerHTML=tools.map(x=>`<span>${esc(x)}</span>`).join('');
